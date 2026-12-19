@@ -19,7 +19,7 @@ delivery-delay-streamlit/
 ├── ecommerce_delivery.pkl          # Saved scikit-learn Pipeline (~16.7 MB)
 ├── ecommerce_delivery_dataset.csv  # Source dataset (4,000 rows, 20 columns)
 ├── README.md                       # Project documentation
-├── requirements.txt                # Python dependencies
+├── requirements.txt                # Pinned Python dependencies
 └── train_model.py                  # Training and evaluation script
 ```
 
@@ -72,7 +72,7 @@ Actual: 1 (Delayed)        193             83
 - **pandas** `3.1.2` — CSV loading and input DataFrame handling
 - **joblib** `1.6.0` — saving and loading the trained pipeline
 
-Required packages are listed in `requirements.txt` (tested with the versions above).
+Exact versions are pinned in `requirements.txt` so `ecommerce_delivery.pkl` deserializes cleanly.
 
 ## Getting Started
 
