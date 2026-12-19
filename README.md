@@ -6,14 +6,14 @@ A machine learning web application built with **Streamlit** and **scikit-learn**
 
 The project separates model training from the web interface:
 - **`train_model.py`** loads and deduplicates the dataset, builds a preprocessing and classification `Pipeline`, evaluates performance on a held-out 20% stratified test split, and serializes the trained model with `joblib`.
-- **`app.py`** loads the pre-trained `ecommerce_delivery.pkl` pipeline and provides a clean, light-themed form where users can enter order details and get an instant prediction.
+- **`app.py`** loads the pre-trained `ecommerce_delivery.pkl` pipeline and provides a clean, dark-themed form where users can enter order details and get an instant prediction.
 
 ## Project Structure
 
 ```text
 delivery-delay-streamlit/
 ├── .streamlit/
-│   └── config.toml                 # Locked light theme configuration
+│   └── config.toml                 # Locked black/dark theme configuration
 ├── .gitignore                      # Excludes virtual environment and cache files
 ├── app.py                          # Streamlit web app (prediction UI)
 ├── ecommerce_delivery.pkl          # Saved scikit-learn Pipeline (~16.7 MB)
